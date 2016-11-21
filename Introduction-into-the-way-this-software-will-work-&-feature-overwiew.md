@@ -1,10 +1,20 @@
-I try to write an overview how the software should work when it is finished.
-It does _not_ mean the features are implemented and ready to use.
+### Introduction and motivation
+By starting foodcoops (= food cooperations) together with friends, neighbors, and like-minded people, you can make your food supply independent from supermarkets and enlarge your power as consumer. You can gain insight into the production of your food and learn to know growers and producers personally instead of just buying stuff from anonymous companies. Together, you can support small-scale and family-run suppliers who are on the brink of extinction because they might not be able to provide considerable amounts for large companies. As a non-profit, private, and closed group you are not bound to pedantry hygienic restrictions, so you can buy dry goods in bulk bags from which the participants can fill their brought in boxes, reducing packaging waste and also reducing the packaging effort for the producer. Often the products are cheaper, so you can save money or convince people who think they don't have enough income to buy organic food to join the foodcoop.
 
-### Introduction
-In our experience, administration and management is the hardest part in working with a foodcoop software as a user. Often the people who organize orders do not know the program on a technical level, so the task is to include useful and complex managing features while keeping it simple and clear for users who just want to participate in an order or buy something from the storage stock.
+Why isn't this the common way we get our food? Actually, for some people, it is. I don't know if the number is increasing or decreasing, as many new projects are founded, while some older groups diminish. Nonetheless, many groups say they just can't afford more participants, because of the organizing work that would have to been taken care of. This is usually the limiting factor.
+
+So what can we do to reduce the effort we have to put into the organization?
+One measurement is to let computer programs help you with it. Sadly, there is no software designed for stock-based foodcoops. There are some for foodcoops with direct distribution (parcels split directly when delivered), to list some: Foodcoopshop, Buygether, Foodsoft. Only the last one supports stock, but with very marginal features and not in a user-friendly way.
+
+That's why we want to write a software that helps participants and organizers of a foodcoop. It will be focussed on the needs of groups who buy goods in **wholesale quantities** from **many individual supplier**s, supporting **bulk** goods that can be taken by the participants in **any amount**, for example in brought in containers.
+
+### Preliminary remarks
+In our experience, administration and management is the hardest part in working with a foodcoop software like this. Often the people who organize orders do not know the program on a technical level, so the task is to include useful and complex managing features while keeping it simple and clear for users who just want to participate in an order or buy something from the storage stock.
 
 We imagine a trust-based group of people with some organizing, some only participating. The software would be used mainly on a computer in the storage room of the foodcoop. When participants take goods from the storage, they need to write down what they take -- using our software, they would note it directly into the software.
+
+In this document, I try to describe how the software should work when it is finished.
+It does _not_ mean the features are implemented and ready to use.
 
 ### What our financial system looks like
 When a new participant gets registered, he/she pays a depositation once, e.g. 100 €. When he leaves the foodcoop, the depositation can be paid out. To buy goods from the storage, a participant first needs to pay in once more: Fill up his balance. The value of the good he takes from the storage then will be subtracted from his account's balance and when it is empty, he needs to make his next inpayment.
@@ -15,6 +25,10 @@ You must choose one currency as anchor currency, yet other currencies with a con
 
 ### Cash flow
 Both depositation and balance inpayments from all the members go into the same pot (or pots) of money. They are _not_ separated. All that money will be used to fill up the storage with goods from the suppliers, and to pay expenditures like devices and rent for the storage room.
+
+### Accounts, persons and virtual users
+We distinguish between a user and his/her account. A user can either be a person or a virtual user (such as a bot). Every user can be tied to multiple accounts, as well as every account can be tied to multiple users.
+Every account can have multiple pay-phases which define how much the account contributes to shared costs or as a membership fee in a specific period of time.
 
 ### Transactions
 The software shall handle various foodcoop-internal transactions:
@@ -49,3 +63,5 @@ Each supplier and offer can be given ratings regarding the product quality or ot
 ### Insertion
 When a delivery arrives and some goods have to be inserted into the storage system, an insertion form can simplify this process. If the delivery has been planned as an order, the order's data can be transferred into the insertion sheet. Of course, goods can be added and deleted. For each good, a batch will automatically be created. General costs like transportation cost can be entered and splitted on the batches' prices according to the respective amounts, total costs, or in a manual way.
 
+### Inventory/stocktaking
+The software will calculate the current stock of each consumable and each batch automatically according to the takings. Nonetheless, you might want to verify and correct this data from time to time by manually counting/weighing each batch stock and aligning the data to the measurements. For this procedure, an inventory form sheet will help. 
