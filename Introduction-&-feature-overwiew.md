@@ -30,7 +30,7 @@ You must choose one currency as anchor currency, yet other currencies with a con
 ### Cash flow
 Both depositation and balance inpayments from all the members go into the same pot (or pots) of money. They are _not_ separated. All that money will be used to fill up the storage with goods from the suppliers, and to pay expenditures like devices and rent for the storage room.
 
-### Accounts, persons and virtual users
+### Accounts, persons, and virtual users
 We distinguish between a user and his/her account. A user can either be a person or a virtual user (such as a bot). Every user can be tied to multiple accounts, as well as every account can be tied to multiple users.
 Every account can have multiple pay-phases which define how much the account contributes to shared costs or as a membership fee in a specific period of time.
 
