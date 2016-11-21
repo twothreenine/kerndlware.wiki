@@ -103,4 +103,4 @@ If you use a web server, you can easily use the software from other places as we
 ### Exchange platform: Sharing information in a foodcoop network
 When the program is able to be released, the next step would be to create a platform on which foodcoops can share their content, such as list of consumables, suppliers and (as far as the suppliers allow that) offers.
 
-You can also imagine to share modifications of the software (plugins etc.) to be shared via such a platform. People from other countries could write translations. It would also be useful to share auto-import plugins that feed data from specific onlineshops and price lists into the software as offers.
+You can also imagine to share modifications of the software (plugins etc.) to be shared via such a platform. People from other countries could write translations for the software. It would also be useful to share auto-import plugins that feed data from specific onlineshops and price lists into the software as offers.
