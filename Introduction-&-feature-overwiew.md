@@ -67,6 +67,8 @@ When a delivery arrives and some goods have to be inserted into the storage syst
 ### Inventory/stocktaking
 The software will calculate the current stock of each consumable and each batch automatically according to the takings. Nonetheless, you might want to verify and correct this data from time to time by manually counting/weighing each batch stock and aligning the data to the measurements. For this procedure, an inventory form sheet will help.
 
+You will be able to choose what to do with the difference in value: Either share the costs/benefits with all the accounts directly or charge it to a virtual account to which the users pay regular fees.
+
 ### Stock overview
 This will be a page that shows a brief overview of the goods available in the storage room. It will be useful for both participants and organizers.
 
