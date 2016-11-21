@@ -8,6 +8,8 @@ One measurement is to let computer programs help you with it. Sadly, there is no
 
 That's why we want to write a software focussed on the needs of groups who buy goods in **wholesale quantities** from **many individual supplier**s, supporting **bulk** goods that can be taken by the participants in **any amount**, for example in brought in containers.
 
+Of course, it won't be limited on food. It can be used by any purchasing group, no matter what type of goods get bought.
+
 ### Preliminary remarks
 I am experienced in organizing stock-based dry foodcoops as I have founded two such projects in Munich, Germany in 2013 and 2014 and co-managed them ever since. For these purposes, I have written a group of excel spreadsheets as a sort of accounting program, but with increasing complexity and amounts of data, they get overcharged. Therefore I'd like to use my experience to co-develop a complex, yet user-friendly program that provides all the requested features.
 
