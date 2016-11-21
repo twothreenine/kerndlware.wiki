@@ -43,6 +43,9 @@ The software shall handle various foodcoop-internal transactions:
 * transfers (transferring balance internally, from one members's account to another)
 * Shared costs or benefits (shared with all members, exceptions possible; will get subtracted from everyone's balance)
 * regular membership fees (so it's up to you whether you use regular fees or distribute the share of costs directly every time an expenditure is been made)
+* balance payouts
+* deposit payouts
+* single insertions of goods
 
 ### Goods: Batches & Consumables
 Regarding the product stock, we want to divide between concrete **batches** and abstract **consumables**.
@@ -50,7 +53,7 @@ A batch is a specific delivery of one consumable from a specific supplier for a 
 A consumable on the other hand is sort of a category, but for a specific product, whose batches replace themselves. For example, "wholegrain wheat flour" could be one -- it can be supplied by various suppliers whose prices may differ. If you want to distinguish between different forms of wholegrain wheat flour and offer them coexistently to the participants, e.g. high-quality one from a local miller and cheap one from a wholesale trade, then you should create one consumable for each.
 
 ### Statistics
-Both every batch and every consumable will have its own statistic, calculating the average consumption per month (or week, year etc). You can also define the period of time which the calculation shall regard. So you can look up the average consumption of e.g. wholegrain wheat flour since the beginning of the foodcoop or just the last ten months. Also, you can look up the average consumption of the single batches and e.g. compare if a higher price resulted in lower consumption; you can also calculate when the current batch's stock will be emptied (exhaustion date) and if it exceeds its date of expiry, take measurements to consume it in time.
+Both every batch and every consumable will have its own statistics, calculating the average consumption per month (or week, year etc). You can also define the period of time which the calculation shall regard. So you can look up the average consumption of e.g. wholegrain wheat flour since it has been available in the storage or just for e.g. the last ten months. Also, you can look up the average consumption of the single batches and e.g. compare if a higher price resulted in lower consumption; you can also calculate when the current batch's stock will be emptied (exhaustion date) and if it will exceed its date of expiry.
 
 ### Planning orders
 A consumable's stock should be looked upon when an order is planned and you need to decide how much you order.
@@ -95,7 +98,7 @@ A computer in a storage room often does not have any online connection. That's w
 If you have a WiFi connection in your storage room (even without internet connection - you only need a connection between the main computer and other devices) it would be possible to run the software at multiple devices at the same time. So the participants don't have to wait in a row to enter their takings in the main computer. If organizers want to plan orders or administrate the data, they can do that on a separate device while participants are taking goods.
 
 ### Use from other places
-If you use a web server, you can easily use the software from other places as well. This allows participants to look up the list of stored goods, plan their next collection in the storage room and read in the encyclopedia from anywhere they have an internet connection. Organizers can also manage the data and plan orders from home or other places they meet.
+If you use a web server, you can easily use the software from other places as well. This allows participants to look up the list of stored goods, plan their next collection in the storage room and read in the encyclopedia from any place where they have an internet connection. Organizers can also manage the data and plan orders from home or other places they meet.
 
 ### Exchange platform: Sharing information in a foodcoop network
 When the program is able to be released, the next step would be to create a platform on which foodcoops can share their content, such as list of consumables, suppliers and (as far as the suppliers allow that) offers.
