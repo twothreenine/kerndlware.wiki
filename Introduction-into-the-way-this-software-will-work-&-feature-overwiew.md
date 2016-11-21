@@ -12,8 +12,7 @@ When a new participant gets registered, he/she pays a depositation once, e.g. 10
 The foodcoop can decide which payment methods can be used. You can open a bank account and say that the members shall make their inpayments as giro transfers. But you can also use a cashbox and/or a safe, if you are a really trust-based group. A combination of both (bank account and cashbox) is also possible.
 You must choose one currency as anchor currency, yet other currencies with a constant conversion rate can be allowed. Technically, you can define anything as a currency, so you can also support regional currencies or create your own internal currency.
 
-**Cash flow**
-Both depositation and balance inpayments from all the members go into the same pot (or pots) of money. They are _not_ separated. All that money will be used to fill up the storage with goods from the suppliers, and to pay expenditures like devices and rent for the storage room.
+**Cash flow**Both depositation and balance inpayments from all the members go into the same pot (or pots) of money. They are _not_ separated. All that money will be used to fill up the storage with goods from the suppliers, and to pay expenditures like devices and rent for the storage room.
 
 **Transactions**
 The software shall handle various foodcoop-internal transactions:
