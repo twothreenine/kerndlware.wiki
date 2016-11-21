@@ -6,7 +6,7 @@ Why isn't this the common way we get our food? Actually, for some people, it is.
 So what can we do to reduce the effort we have to put into the organization?
 One measurement is to let computer programs help you with it. Sadly, there is no software designed for stock-based foodcoops. There are some for foodcoops with direct distribution (parcels split directly when delivered), to list some: Foodcoopshop, Buygether, Foodsoft. Only the last one supports stock, but with very marginal features and not in a user-friendly way.
 
-That's why we want to write a software that helps participants and organizers of a foodcoop. It will be focussed on the needs of groups who buy goods in **wholesale quantities** from **many individual supplier**s, supporting **bulk** goods that can be taken by the participants in **any amount**, for example in brought in containers.
+That's why we want to write a software focussed on the needs of groups who buy goods in **wholesale quantities** from **many individual supplier**s, supporting **bulk** goods that can be taken by the participants in **any amount**, for example in brought in containers.
 
 ### Preliminary remarks
 In our experience, administration and management is the hardest part in working with a foodcoop software like this. Often the people who organize orders do not know the program on a technical level, so the task is to include useful and complex managing features while keeping it simple and clear for users who just want to participate in an order or buy something from the storage stock.
