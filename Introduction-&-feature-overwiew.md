@@ -72,3 +72,5 @@ This will be a page that shows a brief overview of the goods available in the st
 
 ## Further account features
 ### Consumption estimation
+When you found a new foodcoop or plan to buy new products, you might have no idea which amount you need of each consumable. Therefore, each user can fill out a form and entry how much he'd propably consume of each consumable per month.
+The delivered estimations will be extrapolated.
