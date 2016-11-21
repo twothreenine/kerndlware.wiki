@@ -6,6 +6,7 @@ In our experience, administration and management is the hardest part in working 
 We imagine a trust-based group of people with some organizing, some only participating. The software would be used mainly on a computer in the storage room of the foodcoop. When participants take goods from the storage, they need to write down what they take -- using our software, they would note it directly into the software.
 
 **What our financial system looks like**
+
 When a new participant gets registered, he/she pays a depositation once, e.g. 100 €. When he leaves the foodcoop, the depositation can be paid out. To buy goods from the storage, a participant first needs to pay in once more: Fill up his balance. The value of the good he takes from the storage then will be subtracted from his account's balance and when it is empty, he needs to make his next inpayment.
 
 **Payment methods**
