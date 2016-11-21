@@ -88,13 +88,10 @@ A computer in a storage room often does not have any online connection. That's w
 ### Use from multiple computers and mobile devices
 If you have a WiFi connection in your storage room (even without internet connection - you only need a connection between the main computer and other devices) it would be possible to run the software at multiple devices at the same time. So the participants don't have to wait in a row to enter their takings in the main computer. If organizers want to plan orders or administrate the data, they can do that on a separate device while participants are taking goods.
 
-### Use from home
-
+### Use from other places
+If you use a web server, you can easily use the software from other places as well. This allows participants to look up the list of stored goods, plan their next collection in the storage room and read in the encyclopedia from anywhere they have an internet connection. Organizers can also manage the data and plan orders from home or other places they meet.
 
 ### Exchange platform: Sharing information in a foodcoop network
 When the program is able to be released, the next step would be to create a platform on which foodcoops can share their content, such as list of consumables, suppliers and (as far as the suppliers allow that) offers.
 
 You can also imagine to share modifications of the software (plugins etc.) to be shared via such a platform. People from other countries could write translations. It would also be useful to share auto-import plugins that feed data from specific onlineshops and price lists into the software as offers.
-
-
-
