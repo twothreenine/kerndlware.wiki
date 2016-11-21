@@ -9,7 +9,11 @@ One measurement is to let computer programs help you with it. Sadly, there is no
 That's why we want to write a software focussed on the needs of groups who buy goods in **wholesale quantities** from **many individual supplier**s, supporting **bulk** goods that can be taken by the participants in **any amount**, for example in brought in containers.
 
 ### Preliminary remarks
-In our experience, administration and management is the hardest part in working with a foodcoop software like this. Often the people who organize orders do not know the program on a technical level, so the task is to include useful and complex managing features while keeping it simple and clear for users who just want to participate in an order or buy something from the storage stock.
+I am experienced in organizing stock-based dry foodcoops as I have founded two such projects in Munich, Germany in 2013 and 2014 and co-managed them ever since. For these purposes, I have written a group of excel spreadsheets as a sort of accounting program, but with increasing complexity and amounts of data, they get overcharged. Therefore I'd like to use my experience to co-develop a complex, yet user-friendly program that provides all the requested features.
+
+I'm a novice at coding in general and I don't have professional knowledge about business economics. My key skill is in the experience with foodcoops. I can code a bit but often need help. Currently, we are a team of two, me and a friend. So we'd like to invite other people to join coding and help us with technical economic terms.
+
+In my experience, administration and management is the hardest part in working with a foodcoop software like this. Often the people who organize orders do not know the program on a technical level, so the task is to include useful and complex managing features while keeping it simple and clear for users who just want to participate in an order or buy something from the storage stock.
 
 We imagine a trust-based group of people with some organizing, some only participating. The software would be used mainly on a computer in the storage room of the foodcoop. When participants take goods from the storage, they need to write down what they take -- using our software, they would note it directly into the software.
 
