@@ -1,6 +1,7 @@
 I try to write an overview how the software should work when it is finished.
 It does _not_ mean the features are implemented and ready to use.
 
+### Introduction
 In our experience, administration and management is the hardest part in working with a foodcoop software as a user. Often the people who organize orders do not know the program on a technical level, so the task is to include useful and complex managing features while keeping it simple and clear for users who just want to participate in an order or buy something from the storage stock.
 
 We imagine a trust-based group of people with some organizing, some only participating. The software would be used mainly on a computer in the storage room of the foodcoop. When participants take goods from the storage, they need to write down what they take -- using our software, they would note it directly into the software.
@@ -33,26 +34,18 @@ A consumable on the other hand is sort of a category, but for a specific product
 ### Statistics
 Both every batch and every consumable will have its own statistic, calculating the average consumption per month (or week, year etc). You can also define the period of time which the calculation shall regard. So you can look up the average consumption of e.g. wholegrain wheat flour since the beginning of the foodcoop or just the last ten months. Also, you can look up the average consumption of the single batches and e.g. compare if a higher price resulted in lower consumption; you can also calculate when the current batch's stock will be emptied (exhaustion date) and if it exceeds its date of expiry, take measurements to consume it in time.
 
-
-**Planning orders**
-
+### Planning orders
 A consumable's stock should be looked upon when an order is planned and you need to decide how much you order.
 Regarding the ordering interval of the supplier, the storability of the consumable, its average consumption, and the parcels in which the consumable is offered by the supplier, the software will be able to suggest how much you should order of each consumable when you plan an order from a specific supplier.
 
-
-**Offers**
-
+### Offers
 In the database, an **offer** is defined by a specific supplier, price, parcel and minimum quantity.
 So if a supplier offers a consumable in 2 variants and for each 3 different parcels, 6 offers have to be created.
 I imagine to use modules for specific price lists or online shops to import or update the offers automatically.
 
-
-**Ratings**
-
+### Ratings
 Each supplier and offer can be given ratings regarding the product quality or other features like regionality (distance), ecology of the company, etc. The features and how they will be rated can be defined by the user.
 
-
-**Insertion**
-
+### Insertion
 When a delivery arrives and some goods have to be inserted into the storage system, an insertion form can simplify this process. If the delivery has been planned as an order, the order's data can be transferred into the insertion sheet. Of course, goods can be added and deleted. For each good, a batch will automatically be created. General costs like transportation cost can be entered and splitted on the batches' prices according to the respective amounts, total costs, or in a manual way.
 
