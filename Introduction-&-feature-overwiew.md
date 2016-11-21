@@ -68,9 +68,33 @@ When a delivery arrives and some goods have to be inserted into the storage syst
 The software will calculate the current stock of each consumable and each batch automatically according to the takings. Nonetheless, you might want to verify and correct this data from time to time by manually counting/weighing each batch stock and aligning the data to the measurements. For this procedure, an inventory form sheet will help.
 
 ### Stock overview
-This will be a page that shows a brief overview of the goods available in the storage room.
+This will be a page that shows a brief overview of the goods available in the storage room. It will be useful for both participants and organizers.
+
+### Encyclopedia/Wiki
+In this section, participants can read about the suppliers and about the goods in the foodcoop. Everyone can share and read recipes and things to know.
 
 ## Further account features
 ### Consumption estimation
-When you found a new foodcoop or plan to buy new products, you might have no idea which amount you need of each consumable. Therefore, each user can fill out a form and entry how much he'd propably consume of each consumable per month.
-The delivered estimations will be extrapolated.
+When you found a new foodcoop or plan to buy new products, you might have no idea which amount you need of each consumable. Therefore, each user can fill out a form for his account and entry how much he'd propably consume of each consumable per month.
+The delivered estimations will be projected onto the totality of accounts and show the organizers which amount can be bought of each consumable without exceeding its storability.
+
+### Make additional orders
+A section in the account menu that shows which orders are planned and allows the participants to add goods they want to order additionally, as a whole package for themselves.
+
+## Offline and online use
+### Use without internet connection
+A computer in a storage room often does not have any online connection. That's why we will make it optional to save the database locally on the computer or on a web server. The latter will enable lots of useful features I will describe in the following paragraphs, but we don't want to make it a requirement.
+
+### Use from multiple computers and mobile devices
+If you have a WiFi connection in your storage room (even without internet connection - you only need a connection between the main computer and other devices) it would be possible to run the software at multiple devices at the same time. So the participants don't have to wait in a row to enter their takings in the main computer. If organizers want to plan orders or administrate the data, they can do that on a separate device while participants are taking goods.
+
+### Use from home
+
+
+### Exchange platform: Sharing information in a foodcoop network
+When the program is able to be released, the next step would be to create a platform on which foodcoops can share their content, such as list of consumables, suppliers and (as far as the suppliers allow that) offers.
+
+You can also imagine to share modifications of the software (plugins etc.) to be shared via such a platform. People from other countries could write translations. It would also be useful to share auto-import plugins that feed data from specific onlineshops and price lists into the software as offers.
+
+
+
