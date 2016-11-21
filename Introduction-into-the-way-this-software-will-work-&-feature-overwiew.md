@@ -5,24 +5,17 @@ In our experience, administration and management is the hardest part in working 
 
 We imagine a trust-based group of people with some organizing, some only participating. The software would be used mainly on a computer in the storage room of the foodcoop. When participants take goods from the storage, they need to write down what they take -- using our software, they would note it directly into the software.
 
-
 ### What our financial system looks like
 When a new participant gets registered, he/she pays a depositation once, e.g. 100 €. When he leaves the foodcoop, the depositation can be paid out. To buy goods from the storage, a participant first needs to pay in once more: Fill up his balance. The value of the good he takes from the storage then will be subtracted from his account's balance and when it is empty, he needs to make his next inpayment.
 
-
-### **Payment methods**
-
+### Payment methods
 The foodcoop can decide which payment methods can be used. You can open a bank account and say that the members shall make their inpayments as giro transfers. But you can also use a cashbox and/or a safe, if you are a really trust-based group. A combination of both (bank account and cashbox) is also possible.
 You must choose one currency as anchor currency, yet other currencies with a constant conversion rate can be allowed. Technically, you can define anything as a currency, so you can also support regional currencies or create your own internal currency.
 
-
-**Cash flow**
-
+### Cash flow
 Both depositation and balance inpayments from all the members go into the same pot (or pots) of money. They are _not_ separated. All that money will be used to fill up the storage with goods from the suppliers, and to pay expenditures like devices and rent for the storage room.
 
-
-**Transactions**
-
+### Transactions
 The software shall handle various foodcoop-internal transactions:
 * takings (a member takes a good from the storage)
 * restitutions (a members gives a good back to the storage)
@@ -32,16 +25,12 @@ The software shall handle various foodcoop-internal transactions:
 * Shared costs or benefits (shared with all members, exceptions possible; will get subtracted from everyone's balance)
 * regular membership fees (so it's up to you whether you use regular fees or distribute the share of costs directly every time an expenditure is been made)
 
-
-**Goods: Batches & Consumables**
-
+### Goods: Batches & Consumables
 Regarding the product stock, we want to divide between concrete **batches** and abstract **consumables**.
 A batch is a specific delivery of one consumable from a specific supplier for a specific price, for example: The wholegrain wheat flour bought from Mr. Miller on July 18th, 2016 for a price of 1.40 €/kg.
 A consumable on the other hand is sort of a category, but for a specific product, whose batches replace themselves. For example, "wholegrain wheat flour" could be one -- it can be supplied by various suppliers whose prices may differ. If you want to distinguish between different forms of wholegrain wheat flour and offer them coexistently to the participants, e.g. high-quality one from a local miller and cheap one from a wholesale trade, then you should create one consumable for each.
 
-
-**Statistics**
-
+### Statistics
 Both every batch and every consumable will have its own statistic, calculating the average consumption per month (or week, year etc). You can also define the period of time which the calculation shall regard. So you can look up the average consumption of e.g. wholegrain wheat flour since the beginning of the foodcoop or just the last ten months. Also, you can look up the average consumption of the single batches and e.g. compare if a higher price resulted in lower consumption; you can also calculate when the current batch's stock will be emptied (exhaustion date) and if it exceeds its date of expiry, take measurements to consume it in time.
 
 
