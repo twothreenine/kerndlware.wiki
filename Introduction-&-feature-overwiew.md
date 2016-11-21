@@ -51,6 +51,7 @@ Both every batch and every consumable will have its own statistic, calculating t
 ### Planning orders
 A consumable's stock should be looked upon when an order is planned and you need to decide how much you order.
 Regarding the ordering interval of the supplier, the storability of the consumable, its average consumption, and the parcels in which the consumable is offered by the supplier, the software will be able to suggest how much you should order of each consumable when you plan an order from a specific supplier.
+The order can be opened to all participants to add goods of which they want to order a complete parcel for themselves.
 
 ### Offers
 In the database, an **offer** is defined by a specific supplier, price, parcel and minimum quantity.
@@ -64,4 +65,10 @@ Each supplier and offer can be given ratings regarding the product quality or ot
 When a delivery arrives and some goods have to be inserted into the storage system, an insertion form can simplify this process. If the delivery has been planned as an order, the order's data can be transferred into the insertion sheet. Of course, goods can be added and deleted. For each good, a batch will automatically be created. General costs like transportation cost can be entered and splitted on the batches' prices according to the respective amounts, total costs, or in a manual way.
 
 ### Inventory/stocktaking
-The software will calculate the current stock of each consumable and each batch automatically according to the takings. Nonetheless, you might want to verify and correct this data from time to time by manually counting/weighing each batch stock and aligning the data to the measurements. For this procedure, an inventory form sheet will help. 
+The software will calculate the current stock of each consumable and each batch automatically according to the takings. Nonetheless, you might want to verify and correct this data from time to time by manually counting/weighing each batch stock and aligning the data to the measurements. For this procedure, an inventory form sheet will help.
+
+### Stock overview
+This will be a page that shows a brief overview of the goods available in the storage room.
+
+## Further account features
+### Consumption estimation
