@@ -20,4 +20,4 @@ The software shall handle various foodcoop-internal transactions:
 * Shared costs or benefits (shared with all members, exceptions possible; will get subtracted from everyone's balance)
 * regular membership fees (so it's up to you whether you use regular fees or distribute the share of costs directly every time an expenditure is been made)
 
-Regarding the product stock, we want to divide between concrete **batches** (i.e. 
+Regarding the product stock, we want to divide between concrete **batches*** 
