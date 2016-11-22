@@ -87,7 +87,7 @@ In this section, participants can read about the suppliers and about the goods i
 ## Further account features
 ### Consumption estimation
 When you found a new foodcoop or plan to buy new products, you might have no idea which amount you need of each consumable. Therefore, each user can fill out a form for his account and entry how much he'd propably consume of each consumable per month.
-The delivered estimations will be projected onto the totality of accounts and show the organizers which amount can be bought of each consumable without exceeding its storability.
+The delivered estimations will be projected onto the totality of accounts and show the organizers which amount can be bought of each consumable without exceeding its storability. As soon as significant statistics of the average consumption exist, they will be used in place of (or merged with) the estimations. 
 
 ### Make additional orders
 A section in the account menu that shows which orders are planned and allows the participants to add goods they want to order additionally, as a whole package for themselves.
