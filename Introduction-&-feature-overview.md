@@ -6,7 +6,7 @@ Why isn't this the common way we get our food? Actually, for some people, it is.
 So what can we do to reduce the effort we have to put into the organization?
 One measurement is to let computer programs help you with it. Sadly, there is no software designed for stock-based foodcoops. There are some for foodcoops with direct distribution (parcels split directly when delivered), to list some: Foodcoopshop, Buygether, Foodsoft. Only the last one supports stock, but with very marginal features and not in a user-friendly way.
 
-That's why we want to write a software focussed on the needs of groups who buy goods in **wholesale quantities** from **many individual supplier**s, supporting **bulk** goods that can be taken by the participants in **any amount**, for example in brought in containers.
+That's why we want to write a software focussed on the needs of groups who buy goods in **wholesale quantities** from **many individual suppliers**, supporting **bulk** goods that can be taken by the participants in **any amount**, for example in brought in containers.
 
 Of course, it won't be limited on food. It can be used by any purchasing group, no matter what type of goods get bought.
 
@@ -26,28 +26,34 @@ It does _not_ mean the features are implemented and ready to use.
 When a new participant gets registered, he/she pays a depositation once, e.g. 100 €. When he leaves the foodcoop, the depositation can be paid out. To buy goods from the storage, a participant first needs to pay in once more: Filling up his balance. The value of the good he takes from the storage then will be subtracted from his account's balance and when it is empty, he needs to make his next inpayment.
 
 ### Payment methods
-The foodcoop can decide which payment methods can be used. You can open a bank account and say that the members shall make their inpayments as giro transfers. But you can also use a cashbox and/or a safe, if you are a really trust-based group. You can define as many **money boxes** as you want. (if you know a better term for this class of objects, please tell us)
+The foodcoop can decide which payment methods can be used. You can open a bank account and say that the members shall make their inpayments as giro transfers. But you can also use a cashbox and/or a safe, if you are a really trust-based group. You can define as many **money boxes** as you want. (if you know a better term for this class of objects, including bank accounts, please tell us)
 You must choose one currency as anchor currency, yet other currencies can be allowed. Technically, you can define anything as a currency, so you can also support regional currencies or create your own internal currency. But we don't know if we can handle fluctuating conversion rates.
 
 ### Cash flow
-Both depositation and balance inpayments from all the members go into the same pot (or pots) of money. They are _not_ separated. All that money will be used to fill up the storage with goods from the suppliers, and to pay expenditures like devices and rent for the storage room.
+Depositation and balance from all the members are in the same pot (or pots) of money. They are _not_ separated. A depositation simply charges money from the account's balance and credits it as deposit.
+All that money can be used to fill up the storage with goods from the suppliers, and to pay expenditures like devices and rent for the storage room.
 
 ### Accounts, persons, and virtual users
 We distinguish between a user and his/her account. A user can either be a person or a virtual user (such as a bot). Every user can be tied to multiple accounts, as well as every account can be tied to multiple users.
 Every account can have multiple pay-phases which define how much the account contributes to shared costs or as a membership fee in a specific period of time.
 
 ### Transactions
-The software shall handle various foodcoop-internal transactions:
-* takings (a member takes a good from the storage)
-* restitutions (a members gives a good back to the storage)
-* depositations
-* balance inpayments
-* transfers (transferring balance internally, from one members's account to another)
-* Shared costs or benefits (shared with all members, exceptions possible; will get subtracted from everyone's balance)
+The software handles various foodcoop-internal transactions:
+* taking: a member takes a good from the storage, charged from his balance
+* restitution: a member gives a good back to the storage, credited to his balance
+* inpayment: a member pays in cash or via giro transfer, credited to his balance
+* depositation: simply a transcription from balance to deposit, seperated from an actual inpayment
+* transcription to balance: transcription from deposit to balance, so it's like an un-depositation
+* payout: a participant gets paid out cash or via giro transfer, charged from his balance
+* transfer: transferring balance internally, from one account to another, seperated from an actual inpayment
+* sharings: a participant divides an amount of money between a group of participants, possible including the originator's account itself; will be charged from resp. credited to each participating account's balance.
+* * cost sharing: The originator shares an expenditure, so he gets back money from the participants. His balance gets credited, while others' balances get charged with their respective share.
+* * proceeds sharing: If someone receives a benefit in the name of the group, e.g. sells a device, he can split the amount between a group of participants. His balance will get charged, the paricipants' balance credited.
+* * donation: A special type of proceeds sharing where the originator account is excluded automatically
+* * recovery: A special type of cost sharing where the originator account is excluded automatically (does anybody know a better term for this?)
+* credit: An amount of money gets credited (positive amount) resp. charged (negative amount) from one account's balance. Used whenever an account shall receive money from the virtual main balance, including purchase of goods.
+[not yet implemented:]
 * regular membership fees (so it's up to you whether you use regular fees or distribute the share of costs directly every time an expenditure is been made)
-* balance payouts
-* deposit payouts
-* single insertions of goods
 
 ### Goods: Batches & Consumables
 Regarding the product stock, we want to divide between concrete **batches** and abstract **consumables**.
@@ -60,7 +66,7 @@ Both every batch and every consumable will have its own statistics, calculating 
 ### Planning orders
 A consumable's stock should be looked upon when an order is planned and you need to decide how much you order.
 Regarding the ordering interval of the supplier, the storability of the consumable, its average consumption, and the parcels in which the consumable is offered by the supplier, the software will be able to suggest how much you should order of each consumable when you plan an order from a specific supplier.
-The order can be opened to all participants to add goods of which they want to order a complete parcel for themselves.
+The order can be opened to all participants to add goods of which they want to order a complete parcel for themselves (pre-order attachments).
 
 ### Offers
 In the database, an **offer** is defined by a specific supplier, price, parcel and minimum quantity.
@@ -74,7 +80,7 @@ Each supplier and offer can be given ratings regarding the product quality or ot
 When a delivery arrives and some goods have to be inserted into the storage system, an insertion form can simplify this process. If the delivery has been planned as an order, the order's data can be transferred into the insertion sheet. Of course, goods can be added and deleted. For each good, a batch will automatically be created. General costs like transportation cost can be entered and splitted on the batches' prices according to the respective amounts, total costs, or in a manual way.
 
 ### Inventory/stocktaking
-The software will calculate the current stock of each consumable and each batch automatically according to the takings. Nonetheless, you might want to verify and correct this data from time to time by manually counting/weighing each batch stock and aligning the data to the measurements. For this procedure, an inventory form sheet will help.
+The software will calculate the current stock of each consumable and each batch automatically according to the takings. Nonetheless, you might want to verify and correct this data from time to time by manually counting/weighing each batch stock and aligning the data to the measurements. For this procedure, an inventory form sheet will help a lot.
 
 You will be able to choose what to do with the difference in value: Either share the costs/benefits with all the accounts directly or charge it to a virtual account to which the users pay regular fees.
 
