@@ -47,10 +47,10 @@ The software handles various foodcoop-internal transactions:
 * payout: a participant gets paid out cash or via giro transfer, charged from his balance
 * transfer: transferring balance internally, from one account to another, seperated from an actual inpayment
 * sharings: a participant divides an amount of money between a group of participants, possible including the originator's account itself; will be charged from resp. credited to each participating account's balance.
-* * cost sharing: The originator shares an expenditure, so he gets back money from the participants. His balance gets credited, while others' balances get charged with their respective share.
-* * proceeds sharing: If someone receives a benefit in the name of the group, e.g. sells a device, he can split the amount between a group of participants. His balance will get charged, the paricipants' balance credited.
-* * donation: A special type of proceeds sharing where the originator account is excluded automatically
-* * recovery: A special type of cost sharing where the originator account is excluded automatically (does anybody know a better term for this?)
+  * cost sharing: The originator shares an expenditure, so he gets back money from the participants. His balance gets credited, while others' balances get charged with their respective share.
+  * proceeds sharing: If someone receives a benefit in the name of the group, e.g. sells a device, he can split the amount between a group of participants. His balance will get charged, the paricipants' balance credited.
+  * donation: A special type of proceeds sharing where the originator account is excluded automatically
+  * recovery: A special type of cost sharing where the originator account is excluded automatically (does anybody know a better term for this?)
 * credit: An amount of money gets credited (positive amount) resp. charged (negative amount) from one account's balance. Used whenever an account shall receive money from the virtual main balance, including purchase of goods.
 [not yet implemented:]
 * regular membership fees (so it's up to you whether you use regular fees or distribute the share of costs directly every time an expenditure is been made)
