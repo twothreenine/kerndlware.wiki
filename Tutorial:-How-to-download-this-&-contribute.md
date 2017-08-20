@@ -12,7 +12,7 @@ This will run the programm on your local computer.
 Open your favorite browser and go to the url `http://127.0.0.1:8000`
 Now you should be able to use the programm.
 
-8. If you want to view or edit the code, go to the path where you downloaded the repository and open the code files, e.g. core\models.py, in your favorite text editor, for example [Sublime Text](https://www.sublimetext.com/)
+8. If you want to view or edit the code, go to the path where you downloaded the repository and open the code files, e.g. core\models.py, in your favorite text editor, for example [Sublime Text](https://www.sublimetext.com/).
 If you edit the code, save the file, have the server still running, and refresh the regarding page, you should see the differences you've made.
 9. Changes regarding the models (adding an model field or a whole new class in models.py) have to be migrated to the database file via commands: `python manage.py makemigrations` then `python manage.py migrate`
 (some changes, including making a class a subclass of another class, are not migrated so easily)
