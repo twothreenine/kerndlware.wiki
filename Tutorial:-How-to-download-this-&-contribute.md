@@ -13,10 +13,18 @@ Open your favorite browser and go to the url `http://127.0.0.1:8000`
 Now you should be able to use the programm.
 
 8. If you want to view or edit the code, go to the path where you downloaded the repository and open the code files, e.g. core\models.py, in your favorite text editor, for example [Sublime Text](https://www.sublimetext.com/)
-If you edit the code, save the file, have the server still running, and refresh the respective page, you should see the differences you've made.
-9. Changes regarding the models (adding an model field or a whole new class in models.py) have to be migrated to the database file via commands (one by one):
-`python manage.py makemigrations
-python manage.py migrate`
+If you edit the code, save the file, have the server still running, and refresh the regarding page, you should see the differences you've made.
+9. Changes regarding the models (adding an model field or a whole new class in models.py) have to be migrated to the database file via commands: `python manage.py makemigrations` then `python manage.py migrate`
 (some changes, including making a class a subclass of another class, are not migrated so easily)
+10. For synchronizing your data with the github repository, the most important commands are:  
+> git status   # compare your data with the data in the repo  
+Download:  
+> git stash    # delete the changes you have made and get the newest data from the repo  
+> git pull     # get the newest version from the repo and if necessary, you'll get asked for merging changes  
+For uploading:  
+> git add *    # Adds all the files for uploading. Replace * with specific files to only upload them, for example: `git add core\models.py`  
+> git commit -m "bla bla"   # Write in the commend your most important changes  
+> git push     # finally uploads your changes  
+But there are many more useful commands, see github documentation for that.
 
 I work with Windows 7 and can't help very much if you have a problem due to using a different operating system.
