@@ -18,13 +18,17 @@ If you edit the code, save the file, have the server still running, and refresh 
 (some changes, including making a class a subclass of another class, are not migrated so easily)
 10. For synchronizing your data with the github repository, the most important commands are:  
 > git status   # compare your data with the data in the repo  
+
 Download:  
+
 > git stash    # delete the changes you have made and get the newest data from the repo  
 > git pull     # get the newest version from the repo and if necessary, you'll get asked for merging changes  
-For uploading:  
+
+Upload:  
 > git add *    # Adds all the files for uploading. Replace * with specific files to only upload them, for example: `git add core\models.py`  
 > git commit -m "bla bla"   # Write in the commend your most important changes  
 > git push     # finally uploads your changes  
+
 But there are many more useful commands, see github documentation for that.
 
 I work with Windows 7 and can't help very much if you have a problem due to using a different operating system.
