@@ -2,7 +2,7 @@
 2. Create yourself a github account / sign in
 3. Join this repository and download it
 4. Download [python 3.5.2](https://www.python.org/downloads/release/python-352/) (for example "Windows x86-64 executable installer"). Important: At installation, check the option "add this... to PATH". Otherwise you have to add it yourself which is a bit complicated.
-5. Open your favorite command-line interpreter (for example [Cmder](http://cmder.net/)) to that path where you downloaded the repository (or go there by entering something like:   `cd D:\kerndlware`   for example. cd = change directory)
+5. Open your favorite command-line interpreter (for example [Cmder](http://cmder.net/)) to that path where you downloaded the repository (or go there by entering something like:   `cd D:\kerndlware`   for example. cd means "change directory to ...")
 6. Enter in cmder:
 `pip install -r "requirements.txt"`
 This will install all the required extras
